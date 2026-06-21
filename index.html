@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ultimate 15-in-1 Arena</title>
+    <style>
+        :root {
+            --bg: #0b0f19;
+            --panel: #1e293b;
+            --accent: #6366f1;
+            --success: #10b981;
+            --btn-red: #ef4444;
+        }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: var(--bg); color: #fff; margin: 0; padding: 15px;
+            display: flex; flex-direction: column; align-items: center; min-height: 100vh; box-sizing: border-box; user-select: none;
+        }
+        h1 { font-size: 1.8rem; margin: 10px 0 15px 0; text-align: center; font-weight: 800; text-shadow: 0 0 10px rgba(99,102,241,0.5); }
+        
+        .hub-container {
+            background: var(--panel); padding: 25px; border-radius: 24px;
+            width: 100%; max-width: 540px; min-height: 520px; box-sizing: border-box; text-align: center; 
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6); display: block;
+            position: relative; overflow: hidden; border: 1px solid #334155;
+        }
+
+        .inner-screen {
+            display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; height: 100%; width: 100%;
+        }
+
+        .name-input-field {
+            background: #0f172a; border: 2px solid #475569; border-radius: 14px;
+            padding: 14px; color: white; text-align: center; font-size: 1.1rem;
+            width: 85%; margin: 20px auto 10px auto; outline: none; font-weight: bold; transition: 0.2s; box-sizing: border-box;
+        }
+        .name-input-field:focus { border-color: var(--accent); box-shadow: 0 0 15px rgba(99,102,241,0.4); }
+
+        .main-mode-btn {
+            background: #2d3748; color: white; border: 3px solid transparent; padding: 22px 15px;
+            font-size: 1.2rem; font-weight: bold; border-radius: 16px; width: 100%; cursor: pointer; transition: 0.2s;
+        }
+        .comp-btn:
